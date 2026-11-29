@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180" role="img" aria-labelledby="title desc">
+<title id="title">unicodeguard — Invisible Unicode scanner</title><desc id="desc">Animated text integrity check visualization for unicodeguard.</desc>
+<rect width="760" height="180" rx="18" fill="#111827"/>
+<text x="34" y="52" fill="#f8fafc" font-family="monospace" font-size="26" font-weight="700">unicodeguard</text>
+<text x="35" y="78" fill="#94a3b8" font-family="sans-serif" font-size="13">TEXT INTEGRITY CHECK</text>
+<path d="M40 126 H720" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<g fill="none" stroke="#34d399" stroke-width="3"><path d="M95 126 V102"/><path d="M250 126 V87"/><path d="M420 126 V102"/><path d="M610 126 V90"/></g>
+<g fill="#34d399"><circle cx="95" cy="126" r="7"/><circle cx="250" cy="126" r="7"/><circle cx="420" cy="126" r="7"/><circle cx="610" cy="126" r="7"/></g>
+<circle cx="250" cy="126" r="12" fill="none" stroke="#34d399"><animate attributeName="r" values="8;24;8" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="610" cy="126" r="12" fill="none" stroke="#34d399" opacity=".6"><animate attributeName="r" values="8;21;8" dur="3.6s" begin=".7s" repeatCount="indefinite"/></circle>
+<text x="40" y="158" fill="#64748b" font-family="monospace" font-size="10">INSPECT</text><text x="720" y="158" fill="#64748b" text-anchor="end" font-family="monospace" font-size="10">REPORT</text></svg>
